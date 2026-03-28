@@ -1,0 +1,86 @@
+/* Reset básico para remover margens padrão */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Estilo geral do corpo da página */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f1ea; /* Cor de fundo suave (creme) */
+    color: #333333;
+    line-height: 1.6;
+}
+
+/* Cabeçalho */
+header {
+    background-color: #3c2a21; /* Marrom escuro (café) */
+    color: #ffffff;
+    text-align: center;
+    padding: 2rem 0;
+    border-bottom: 5px solid #d5cea3; /* Detalhe dourado/caqui */
+}
+
+header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+}
+
+header p {
+    font-style: italic;
+    color: #d5cea3;
+}
+
+/* Área principal (conteúdo) */
+main {
+    max-width: 800px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+}
+
+/* Seções */
+section {
+    background-color: #ffffff;
+    padding: 1.5rem;
+    margin-bottom: 1.5rem;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1); /* Sombra leve */
+}
+
+section h2 {
+    color: #3c2a21;
+    margin-bottom: 1rem;
+    border-bottom: 2px solid #e5e5e5;
+    padding-bottom: 0.5rem;
+}
+
+/* Lista do Menu */
+.menu ul {
+    list-style-type: none; /* Remove as bolinhas da lista */
+}
+
+.menu li {
+    background-color: #fafafa;
+    margin-bottom: 0.5rem;
+    padding: 1rem;
+    border-left: 4px solid #3c2a21;
+    border-radius: 4px;
+    display: flex;
+    justify-content: space-between; /* Separa o nome do preço */
+    align-items: center;
+}
+
+.menu li span {
+    font-weight: bold;
+    color: #27ae60; /* Verde para destacar o preço */
+}
+
+/* Rodapé */
+footer {
+    text-align: center;
+    padding: 1.5rem 0;
+    background-color: #333333;
+    color: #ffffff;
+    margin-top: 2rem;
+}
